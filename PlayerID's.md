@@ -1,1355 +1,1354 @@
-Player_Name,PlayerID
-Fernando Abad,472551
-Bryan Abreu,650556
-Jose Abreu,547989
-Ronald Acuna,660670
-Jason Adam,592094
-Willy Adames,642715
-Austin Adams,542866
-Chance Adams,664856
-Matthew Adams,571431
-Jim Adduci,451192
-Ehire Adrianza,501303
-Dario Agrazal,642607
-Jesus Aguilar,542583
-Nicholas Ahmed,605113
-Ruben Alaniz,595798
-Matthew Albers,458006
-Hanser Alberto,593643
-Ozhaino Albies,645277
-Sandy Alcantara,645261
-Victor Alcantara,622505
-Scott Alexander,518397
-Tyler Alexander,641302
-Jorge Alfaro,595751
-Anthony Alford,546990
-Kolby Allard,663465
-Austin Allen,664119
-Cody Allen,592102
-Greg Allen,656185
-Logan Allen,663531
-Abraham Almonte,501659
-Yency Almonte,622075
-Reinaldo Almora,546991
-Peter Alonso,624413
-Yonder Alonso,475174
-Daniel Altavilla,656186
-Aaron Altherr,571437
-Jose Altuve,514888
-Jose Alvarado,621237
-Jose Alvarez,501625
-Yordan Alvarez,670541
-Adbert Alzolay,640470
-Brett Anderson,474463
-Brian Anderson,605119
-Robert Anderson,502624
-Cody Anderson,594736
-Andrew Anderson,623454
-Justin Anderson,605121
-Nick Anderson,623433
-Shaun Anderson,641312
-Tanner Anderson,664196
-Timothy Anderson,641313
-Tyler Anderson,542881
-Matthew Andriese,542882
-Elvis Andrus,462101
-Miguel Andujar,609280
-Aristides Aquino,606157
-Victor Arano,644364
-Pedro Araujo,606478
-Christopher Archer,502042
-Orlando Arcia,606115
-Nolan Arenado,571448
-Rogelio Armenteros,660494
-Shawn Armstrong,542888
-Randy Arozarena,668227
-Luis Arraez,650333
-Jacob Arrieta,453562
-Christian Arroyo,624414
-Humberto Arteaga,600858
-Willians Astudillo,553902
-Christopher Austin,592122
-Abiatal Avelino,623214
-Alexander Avila,488671
-Pedro Avila,658648
-Luis Avilan,501593
-Harrison Bader,664056
-Ednel Baez,595879
-Michel Baez,673258
-Pedro Baez,520980
-Sandy Baez,622783
-David Bailey,456701
-Manuel Banuelos,544365
-Luke Bard,572703
-Scott Barlow,605130
-Austin Barnes,605131
-Jacob Barnes,606930
-Matthew Barnes,598264
-Anthony Barnette,501817
-Tucker Barnhart,571466
-Kyle Barraclough,607457
-Franklin Barreto,620439
-Jake Barrett,545332
-Jaime Barria,642545
-Tyler Bashlor,641341
-Anthony Bass,542914
-Christopher Bassitt,605135
-Trevor Bauer,545333
-Jakob Bauers,641343
-Gerson Bautista,639373
-Matthew Beaty,607461
-James Beckham,493596
-Timothy Beckham,542921
-David Bednar,670280
-Cameron Bedrosian,592135
-Tyler Beede,595881
-Jalen Beeks,656222
-Joshua Bell,605137
-Cody Bellinger,641355
-Brandon Belt,474832
-Anthony Bemboom,621532
-Andrew Benintendi,643217
-Travis Bergen,664157
-Jose Berrios,621244
-Jonathon Berti,542932
-Chad Bettis,518452
-Markus Betts,605141
-Joseph Biagini,607352
-Bo Bichette,666182
-Jesse Biddle,592145
-Shane Bieber,669456
-Cavan Biggio,624415
-Gregory Bird,595885
-Ronald Bird,613317
-Braden Bishop,623323
-Tyson Blach,621389
-Raymond Black,605143
-Paul Blackburn,621112
-Charles Blackmon,453568
-Alessandre Blandino,607468
-Michael Blazek,518468
-Richard Bleier,542947
-Jerry Blevins,460283
-Xander Bogaerts,593428
-Ronald Bolanos,671790
-Skye Bolt,621450
-Jorge Bonifacio,593528
-Ryan Borucki,621366
-Jeffrey Boshers,542953
-David Bote,623520
-Justin Bour,571506
-Peter Bourjos,488721
-James Bourque,630263
-Matthew Bowman,621199
-Bradley Boxberger,502202
-Matthew Boyd,571510
-Brad Brach,542960
-Chasen Bradford,607473
-Jackie Bradley Jr.,598265
-Archie Bradley,605151
-Bobby Bradley,656252
-Michael Brantley,488726
-Robert Brantly,542963
-Ryan Brasier,518489
-Steven Brault,643230
-Ryan Braun,460075
-John Brebbia,605154
-Alexander Bregman,608324
-Brandon Brennan,592165
-Colten Brewer,605155
-Austin Brice,592169
-Jeff Brigham,656257
-Lewis Brinson,621446
-Socrates Brito,593647
-Zackary Britton,502154
-Aaron Brooks,605156
-Michael Brosseau,670712
-Seth Brown,664913
-Keon Broxton,542979
-Jay Bruce,457803
-Kristopher Bryant,592178
-Clay Buchholz,453329
-Ryan Buchter,488748
-Walker Buehler,621111
-Madison Bumgarner,518516
-Aaron Bummer,607481
-Dylan Bundy,605164
-Nicholas Burdi,595897
-Brock Burke,656271
-Corbin Burnes,669203
-Ryan Burr,621114
-Andrew Butera,460077
-Ty Buttrey,621142
-Byron Buxton,621439
-Asdrubal Cabrera,452678
-Genesis Cabrera,650893
-Melky Cabrera,466320
-Jose Cabrera,408234
-Trevor Cahill,502239
-Lorenzo Cain,456715
-Kole Calhoun,594777
-Willie Calhoun,641432
-Johan Camargo,622666
-Jeimer Candelario,600869
-Mark Canha,592192
-Griffin Canning,656288
-Robinson Cano,429664
-Matthew Carasiti,571539
-Victor Caratini,605170
-Shane Carle,641438
-Darrell Carpenter,502304
-Matthew Carpenter,572761
-Ryan Carpenter,543001
-Carlos Carrasco,471911
-Curtis Casali,592200
-Andrew Cashner,488768
-Nicholas Castellanos,592206
-Diego Castillo,650895
-Jose Castillo,620454
-Luis Castillo,622491
-Welington Castillo,456078
-Wilkin Castillo,446868
-Harold Castro,605612
-Jason Castro,488771
-Miguel Castro,612434
-Starlin Castro,516770
-Willi Castro,650489
-Andrew Cave,595909
-Dylan Cease,656302
-Xavier Cedeno,458584
-Francisco Cervelli,465041
-Luis Cessa,570666
-Jhoulys Chacin,468504
-Andrew Chafin,605177
-Yu-Cheng Chang,644374
-Albertin Chapman,547973
-Matt Chapman,656305
-Jon Chargois,608638
-Tyler Chatwood,543022
-Jesse Chavez,445926
-Michael Chavis,656308
-Wei-Yin Chen,612672
-Robinson Chirinos,455139
-Yonny Chirinos,630023
-Ji-Man Choi,596847
-Shin-Soo Choo,425783
-Adam Cimber,643256
-Steven Cishek,518553
-Jose Cisnero,542585
-Nicholas Ciuffo,624419
-Aaron Civale,650644
-Taylor Clarke,664199
-Emmanuel Clase,661403
-Alexander Claudio,592222
-Michael Clevinger,605182
-Tyler Clippard,461325
-Alexander Cobb,502171
-Andrew Cole,595918
-Gerrit Cole,543037
-Taylor Cole,518566
-Timothy Collins,525768
-Zachary Collins,641470
-Alexander Colome,517008
-Michael Conforto,624424
-Adam Conley,543045
-Willson Contreras,575929
-Samuel Coonrod,656322
-Garrett Cooper,643265
-Patrick Corbin,571578
-Ryan Cordell,641477
-Franchy Cordero,614173
-Jimmy Cordero,622772
-Carlos Correa,621043
-Nestor Cortes Jr.,641482
-Ryan Court,606956
-Dylan Covey,592229
-Zachary Cozart,446359
-Dylan Cozens,622226
-Brandon Crawford,543063
-John Crawford,641487
-Stefan Crichton,592233
-Kyle Crick,605195
-Christopher Cron,543068
-Kevin Cron,605196
-Nelson Cruz,443558
-Noel Cuevas,571595
-Charles Culberson,518586
-John Curtiss,595928
-Cheslor Cuthbert,596144
-Travis dArnaud,518595
-David Dahl,621311
-Yu Darvish,506433
-Zachary Davies,605200
-Austin Davis,656354
-Christopher Davis,448801
-Jonathan Davis,641505
-Khris Davis,501981
-Rajai Davis,434658
-William Davis,606959
-Taylor Davis,543089
-Wade Davis,451584
-Grant Dayton,594795
-Yonathan Daza,602074
-Chase De Jong,608328
-Jose De Leon,592254
-Enyel De Los Santos,660853
-Austin Dean,621573
-Jacob deGrom,594798
-Paul DeJong,657557
-Miguel Del Pozo,600887
-Nicholas Delmonico,547170
-Travis Demeritte,641513
-Daniel Descalso,518614
-Anthony DeSclafani,543101
-Delino DeShields,592261
-Ian Desmond,435622
-Odrisamer Despaigne,628333
-Ross Detwiler,446321
-Christopher Devenski,606965
-Rafael Devers,646240
-Aledmys Diaz,649557
-Edwin Diaz,621242
-Elias Diaz,553869
-Isan Diaz,656371
-Jairo Diaz,545064
-Miguel Diaz,622766
-Yandy Diaz,650490
-Yennsy Diaz,660546
-Alexander Dickerson,543105
-McKenzie Dickerson,572816
-Phillip Diehl,670426
-Jacob Diekman,518617
-Derek Dietrich,518618
-Wilmer Difo,594694
-Nicholas Dini,664926
-Brandon Dixon,641525
-Randy Dobnak,677976
-Seranthony Dominguez,622554
-Joshua Donaldson,518626
-Sean Doolittle,448281
-Kyle Dowdy,664871
-James Dozier,572821
-Hunter Dozier,641531
-Oliver Drake,543118
-Brandon Drury,592273
-Mauricio Dubon,643289
-Lucas Duda,446263
-Tyler Duffey,608648
-Daniel Duffy,518633
-Matthew Duffy,622110
-Steven Duggar,621453
-Robert Dugger,667498
-Zachary Duke,435043
-Ryan Dull,623430
-Michael Dunn,445197
-Jon Duplantier,641541
-Montana DuRapau,657566
-Adam Duvall,594807
-Jarrod Dyson,502481
-Samuel Dyson,473879
-Ryan Eades,592280
-Adam Eaton,594809
-Thomas Edman,669242
-Carl Edwards,605218
-Jonathan Edwards,457754
-Zachary Eflin,621107
-Jerad Eickhoff,595191
-Roenis Elias,606273
-Christopher Ellis,595939
-Jacob Elmore,518653
-Edwin Encarnacion,429665
-Adam Engel,641553
-Nathan Eovaldi,543135
-Robert Erlin,572362
-Phillip Ervin,640447
-Eduardo Escobar,500871
-Luis Escobar,650813
-Thomas Eshelman,664045
-Carlos Estevez,608032
-Marco Estrada,462136
-Thairo Estrada,642731
-Peter Fairbanks,664126
-Jeurys Familia,544727
-Jacob Faria,607188
-George Farmer,571656
-James Farmer,571657
-Luke Farrell,608652
-Erick Fedde,607200
-Timothy Federowicz,543148
-Ryan Feierabend,456387
-Michael Feliz,593140
-Caleb Ferguson,657571
-Jose Fernandez,622774
-Junior Fernandez,658551
-Matthew Festa,670036
-Michael Fiers,571666
-Heath Fillmyer,641571
-Derek Fisher,605233
-Jack Flaherty,656427
-Ryan Flaherty,475247
-David Fletcher,664058
-Christopher Flexen,623167
-Wilmer Flores,527038
-Dylan Floro,571670
-Cole Flowers,452095
-Brian Flynn,543169
-Michael Foltynewicz,592314
-Wilmer Font,521655
-Michael Ford,645801
-John Forsythe,523253
-William Fowler,451594
-Jake Fraley,641584
-Tyler France,664034
-Maikel Franco,596748
-Caleb Frare,621350
-Adam Frazier,624428
-Clint Frazier,640449
-Todd Frazier,453943
-Kyle Freeland,607536
-Frederick Freeman,518692
-Michael Freeman,502273
-Samuel Freeman,518693
-David Freese,501896
-David Freitas,571679
-Max Fried,608331
-Jace Fry,605240
-Paul Fry,643316
-Josh Fuentes,658069
-Carson Fulmer,608334
-Andrew Gagnon,543193
-Rocky Gale,502570
-Cameron Gallagher,595956
-Giovanny Gallegos,606149
-Zachary Gallen,668678
-Joseph Gallo,608336
-Isaac Galloway,543194
-Freddy Galvis,520471
-Benjamin Gamel,592325
-John Gant,607231
-Aramis Garcia,605244
-Avisail Garcia,541645
-Bryan Garcia,650530
-Edgar Garcia,658305
-Greg Garcia,594824
-Jarlin Garcia,606424
-Leury Garcia,544725
-Luis Garcia,472610
-Joshua Garcia,670329
-Robel Garcia,596825
-Yimi Garcia,554340
-Brett Gardner,458731
-Kyle Garlick,664247
-Dustin Garneau,572863
-Amir Garrett,607237
-Reed Garrett,657585
-Ryan Garton,623439
-Mitchell Garver,641598
-Kevin Gausman,592332
-Samuel Gaviglio,543208
-Cory Gearrin,518715
-Ryan Gennett,571697
-Michael Gerber,595222
-Domingo German,593334
-Ian Gibaut,664139
-Kyle Gibson,502043
-Kenneth Giles,571704
-Sean Gilmartin,543219
-Kevin Ginkel,656464
-Lucas Giolito,608337
-Mychal Givens,571710
-Tyler Glasnow,607192
-Zachary Godley,643327
-Ryan Goins,572365
-Paul Goldschmidt,502671
-Yan Gomes,543228
-Carlos Gomez,460576
-Jeanmar Gomez,491646
-Anthony Gonsolin,664062
-Marco Gonzales,594835
-Carlos Gonzalez,471865
-Alexander Gonzalez,592346
-Erik Gonzalez,570481
-Giovany Gonzalez,461829
-Marwin Gonzalez,503556
-Cartier Goodrum,592348
-Brian Goodwin,571718
-Nicholas Goody,580792
-Alex Gordon,460086
-Devaris Gordon,543829
-Terrance Gore,605253
-Philip Gosselin,594838
-Trevor Gott,641627
-Matthew Grace,594840
-Yasmani Grandal,518735
-Curtis Granderson,434158
-Brusdar Graterol,660813
-Juan Graterol,492802
-Jonathan Gray,592351
-Sonny Gray,543243
-Chad Green,643338
-Zach Green,608339
-Shane Greene,572888
-Lucas Gregerson,502381
-Mariekson Gregorius,544369
-Grayson Greiner,606988
-Donald Greinke,425844
-Randal Grichuk,545341
-Trenton Grisham,663757
-Robert Grossman,543257
-Zac Grotz,665093
-Robert Gsellman,607229
-Reymin Guduan,594056
-Deolis Guerra,500610
-Javier Guerra,642770
-Luis Guerra,457915
-Junior Guerra,448855
-Vladimir Guerrero Jr.,665489
-Tayron Guerrero,594027
-Christopher Guerrieri,605260
-Taylor Guilbeau,607555
-Luis Guillorme,641645
-Lourdes Gurriel Jr.,666971
-Yulieski Gurriel,493329
-Jandel Gustave,594311
-Kelvin Gutierrez,642721
-Ronald Guzman,608597
-Jedd Gyorko,576397
-Eric Haase,606992
-Josh Hader,623352
-Samuel Haggerty,664059
-David Hale,571735
-Matthew Hall,664180
-Colbert Hamels,430935
-Billy Hamilton,571740
-John Hammer,670456
-Garrett Hampson,641658
-Bradley Hand,543272
-Mitchell Haniger,571745
-Alen Hanson,593700
-Ian Happ,664023
-James Happ,457918
-Blaine Hardy,543278
-Bryce Harper,547180
-Ryne Harper,607560
-William Harris,501789
-Joshua Harrison,543281
-Donnie Hart,643354
-Geoffery Hartlieb,664129
-Hunter Harvey,640451
-Joseph Harvey,642840
-Matthew Harvey,518774
-Adam Haseley,656514
-Ryon Healy,592387
-Andrew Heaney,571760
-Taylor Hearn,621368
-Adeiny Hechavarria,588751
-Austin Hedges,595978
-Scott Heineman,595981
-Jeremy Hellickson,476451
-Ryan Helsley,664854
-Richard Hembree,592390
-Kyle Hendricks,543294
-Liam Hendriks,521230
-Guillermo Heredia,628338
-Jimmy Herget,623474
-Michael Hermosillo,641684
-Cesar Hernandez,514917
-Darwinzon Hernandez,650382
-David Hernandez,456696
-Elieser Hernandez,622694
-Enrique Hernandez,571771
-Felix Hernandez,433587
-Gorkys Hernandez,491676
-Jonathan Hernandez,642546
-Marco Hernandez,593523
-Teoscar Hernandez,606192
-Kelvin Herrera,516969
-Odubel Herrera,546318
-Rosell Herrera,594011
-Christopher Herrmann,543302
-David Hess,605276
-Jason Heyward,518792
-Aaron Hicks,543305
-John Hicks,543308
-Jordan Hicks,663855
-Kyle Higashioka,543309
-Trevor Hildenberger,657610
-Richard Hill,448179
-Timothy Hill,657612
-Samuel Hilliard,656541
-Yoshihisa Hirano,673633
-Keston Hiura,669374
-Jeffrey Hoffman,656546
-John Holaday,592407
-Jonathan Holder,656547
-Derek Holland,502706
-Gregory Holland,518813
-Clayton Holmes,605280
-Brock Holt,571788
-Rhys Hoskins,656555
-Eric Hosmer,543333
-Adrian Houser,605288
-Sam Howard,607572
-James Hoyt,624586
-Wei-Chieh Huang,658791
-Dakota Hudson,641712
-Daniel Hudson,543339
-William Hughes,453172
-Nicholas Hundley,460026
-Raymond Hunter,488984
-Christopher Iannetta,455104
-Jose Iglesias,578428
-Raisel Iglesias,628452
-Ender Inciarte,542255
-Cole Irvin,608344
-Alex Jackson,656577
-Drew Jackson,623515
-Edwin Jackson,429719
-Randy Jackson,543351
-Luke Jackson,592426
-Joshua James,657624
-Travis Jankowski,608671
-Daniel Jansen,643376
-Kenley Jansen,445276
-Jonathan Jay,445055
-Jeremy Jeffress,502026
-Daniel Jennings,543359
-Williams Jerez,605301
-Jake Jewell,657228
-Eduardo Jimenez,621592
-Eloy Jimenez,650391
-Joe Jimenez,641729
-Connor Joe,656582
-Christopher Johnson,598271
-Daniel Johnson,597113
-Adam Jones,430945
-JaCoby Jones,592444
-Nathan Jones,518858
-Caleb Joseph,543376
-Corban Joseph,543377
-Matthew Joyce,459964
-Aaron Judge,592450
-Jakob Junis,596001
-Ariel Jurado,642558
-Thomas Kahnle,592454
-Jung Ho Kang,628356
-Nathan Karns,501992
-Keone Kela,605309
-Brad Keller,641745
-Kyle Keller,664918
-Mitch Keller,656605
-Shawn Kelley,518875
-Trevor Kelley,665001
-Carson Kelly,608348
-Joseph Kelly,523260
-Kenneth Kelly,518876
-Matthew Kemp,461314
-Anthony Kemp,643393
-Howie Kendrick,435062
-Ian Kennedy,453178
-Maximilian Kepler,596146
-Clayton Kershaw,477132
-Dallas Keuchel,572971
-Carter Kieboom,666198
-Kevin Kiermaier,595281
-Yusei Kikuchi,579328
-Craig Kimbrel,518886
-Isiah Kiner-Falefa,643396
-Scott Kingery,664068
-Nicholas Kingham,592468
-Tyler Kinley,641755
-Ian Kinsler,435079
-Brandon Kintzler,445213
-Jason Kipnis,543401
-Andrew Kittredge,552640
-Branden Kline,571858
-Corey Kluber,446372
-Andrew Knapp,595284
-Andrew Knizner,668800
-Matthew Koch,571863
-Adam Kolarek,592473
-Kevin Kramer,596012
-Erik Kratz,456124
-Joel Kuhnel,669270
-Thomas La Stella,600303
-Juan Lagares,501571
-Brady Lail,621078
-Travis Lakins,664042
-Jake Lamb,571875
-Peter Lambert,663567
-Dinelson Lamet,659275
-Eric Lauer,641778
-Ramon Laureano,657656
-Ryan Lavarnway,543432
-Derek Law,571882
-Michael Leake,502190
-Wade LeBlanc,453281
-Jose Leclerc,600917
-David LeMahieu,518934
-Sandy Leon,506702
-Dominic Leone,608678
-Jonathan Lester,452657
-Domingo Leyba,642736
-Tzu-Wei Lin,624407
-Francisco Lindor,596019
-Francisco Liriano,434538
-Zack Littell,641793
-Edward Lively,594902
-Jonathan Loaisiga,642528
-Timothy Locastro,641796
-Andrew Lockett,621141
-Shedric Long,643418
-Evan Longoria,446334
-Timothy Lopes,621005
-Jorge Lopez,605347
-Nicholas Lopez,670032
-Pablo Lopez,641154
-Reynaldo Lopez,625643
-Yoan Lopez,661255
-Michael Lorenzen,547179
-Aaron Loup,571901
-Richard Lovelady,663992
-Brandon Lowe,664040
-David Lowe,663993
-Joshua Lucas,572998
-Joseph Lucchesi,664192
-Elvis Luciano,672773
-Jonathan Lucroy,518960
-Dawel Lugo,608475
-Jacob Lugo,607625
-Jordan Luplow,656669
-Gavin Lux,666158
-Jordan Lyles,543475
-Michael Lynn,458681
-Tyler Lyons,544928
-Manuel Machado,592518
-Kenta Maeda,628317
-Matthew Magill,543483
-Tyler Mahle,641816
-Michael Mahtook,543484
-Luke Maile,571912
-Martin Maldonado,455117
-Sean Manaea,640455
-Joseph Mancini,641820
-Joseph Mantiply,573009
-Dillon Maples,596027
-Nicholas Margevicius,676606
-Manuel Margot,622534
-Jacob Marisnick,545350
-Nicholas Markakis,455976
-Parker Markel,571917
-German Marquez,608566
-Deven Marrero,571918
-Evan Marshall,605359
-Ketel Marte,606466
-Starling Marte,516782
-Brett Martin,656685
-Christopher Martin,455119
-Corbin Martin,656686
-Jason Martin,641829
-Leonys Martin,547982
-Richard Martin,621006
-Russell Martin,431145
-Carlos Martinez,593372
-Julio Martinez,502110
-Jose Martinez,500874
-Nicholas Martini,605361
-Jeffery Mathis,425772
-Phillip Maton,664208
-Steven Matz,571927
-Dustin May,669160
-Trevor May,543507
-Cameron Maybin,457727
-Michael Mayers,594577
-David Mayfield,608686
-Timothy Mayza,641835
-Nomar Mazara,608577
-Chris Mazza,607391
-Ryan McBroom,643436
-Brian McCann,435263
-James McCann,543510
-Kevin McCarthy,641838
-Reginald McClain,596035
-Andrew McCutchen,457705
-Timothy McFarland,519008
-Jacob McGee,459429
-Kyle McGowin,641851
-Reese McGuire,624512
-Collin McHugh,543521
-Brendan McKay,656713
-David McKay,641853
-William McKinney,641856
-Ryan McMahon,641857
-Jeff McNeil,643446
-Alex McRae,656725
-Austin Meadows,640457
-John Means,607644
-Adalberto Mejia,606167
-Francisco Mejia,642336
-Mark Melancon,453343
-Timothy Melville,543532
-Daniel Mendick,664901
-Conner Menez,669214
-Daniel Mengden,596043
-Oscar Mercado,640458
-Jordy Mercer,474568
-Whitley Merrifield,593160
-Keynan Middleton,641871
-Miles Mikolas,571945
-Wade Miley,489119
-Andrew Miller,453192
-Bradley Miller,543543
-Justin Miller,502522
-Shelby Miller,571946
-Alec Mills,621219
-Hoby Milner,571948
-Tomaso Milone,543548
-Juan Minaya,573668
-Michael Minor,501985
-Alex Minter,621345
-Yadier Molina,425877
-Yoan Moncada,660162
-Raul Mondesi,609275
-Francelis Montas,593423
-Rafael Montero,606160
-Michael Montgomery,543557
-Andrew Moore,621058
-Dylan Moore,664238
-Matthew Moore,519043
-Kendrys Morales,434778
-Colin Moran,592567
-Adrian Morejon,670970
-Mitchell Moreland,519048
-Adam Morgan,605388
-Michael Morin,573046
-Max Moroff,621559
-Reyes Moronta,606625
-Justis Morrison,489149
-Charles Morton,450203
-Michael Moustakas,519058
-Boyce Mullins,656775
-Maxwell Muncy,571970
-Andres Munoz,662253
-Yairo Munoz,622168
-Daniel Murphy,502517
-John Murphy,571974
-Thomas Murphy,608596
-Harrison Musgrave,643466
-Joseph Musgrove,605397
-William Myers,571976
-Tyler Naquin,571980
-Omar Narvaez,553882
-Joshua-Douglas Naylor,647304
-Kristopher Negron,502117
-James Nelson,519076
-Hector Neris,593576
-Patrick Neshek,450212
-Sheldon Neuse,641914
-Dovydas Neverauskas,596720
-Christopher Newberry,623470
-Sean Newcomb,656794
-Kevin Newman,621028
-Juan Nicasio,504379
-Tomas Nido,621512
-Brandon Nimmo,607043
-Hector Noesi,456051
-Stephen Nogosek,668665
-Aaron Nola,605400
-Austin Nola,543592
-Jake Noll,669738
-Daniel Norris,596057
-James Norwood,656803
-Jacob Nottingham,641924
-Ivan Nova,467100
-Dominic Nunez,624513
-Eduardo Nunez,456488
-Renato Nunez,600524
-Peter OBrien,598284
-Brian OGrady,657434
-Ryan OHearn,656811
-Tyler ONeill,641933
-Ryan ORourke,594951
-Scott Oberg,623184
-Rougned Odor,596059
-Jacob Odorizzi,543606
-Seunghwan Oh,493200
-Shohei Ohtani,660271
-Matthew Olson,621566
-Tyler Olson,621397
-Rafael Ortega,542364
-Luis Ortiz,656814
-Joshua Osich,592612
-Jose Osuna,591741
-Roberto Osuna,532077
-Corey Oswalt,621261
-Daniel Otero,519096
-Adam Ottavino,493603
-Christopher Owings,572008
-Marcell Ozuna,542303
-Christopher Paddack,663978
-Emilio Pagan,641941
-Daniel Palka,594953
-Joseph Palumbo,643478
-Joseph Panik,605412
-Thomas Pannone,623381
-Richard Parker,453284
-Jarrett Parker,592620
-Gerardo Parra,467827
-Arthur Parsons,641149
-James Paxton,572020
-Joel Payamps,606303
-Pedro Payano,622797
-James Pazos,572021
-Bradley Peacock,502748
-Steven Pearce,456665
-Joc Pederson,592626
-Dustin Pedroia,456030
-Felix Pena,570240
-Hunter Pence,452254
-Senger Peralta,444482
-Freddy Peralta,642547
-Wandy Peralta,593974
-Wily Peralta,503449
-Jose Peraza,606299
-Luis Perdomo,606131
-Cionel Perez,672335
-Hernan Perez,541650
-Martin Perez,527048
-Michael Perez,605421
-Oliver Perez,424144
-Roberto Perez,547379
-Dillon Peters,596071
-Dustin Peterson,640460
-Jace Peterson,607054
-Timothy Peterson,623402
-Yusmeiro Petit,433589
-Jacob Petricka,502593
-Thomas Pham,502054
-Joshua Phegley,572033
-David Phelps,475479
-Brett Phillips,621433
-Evan Phillips,623465
-Kevin Pillar,607680
-Manuel Pina,444489
-Chadwick Pinder,640461
-Michael Pineda,501381
-Ricardo Pinto,620982
-Jose Pirela,517369
-Stephen Piscotty,572039
-Nicholas Pivetta,601713
-Kevin Plawecki,608700
-Zach Plesac,668676
-Adam Plutko,592644
-Colin Poche,621363
-Gregory Polanco,570256
-Jorge Polanco,593871
-Allen Pollock,572041
-Thomas Pomeranz,519141
-Daniel Ponce de Leon,594965
-Sean Poppen,664092
-Frederick Porcello,519144
-Gerald Posey,457763
-Brooks Pounders,572044
-Robert Poyner,596074
-Martin Prado,445988
-Thomas Pressly,519151
-David Price,456034
-Jurickson Profar,595777
-Austin Pruitt,643493
-Cesar Puello,527049
-Yasiel Puig,624577
-Jose Pujols,405395
-Andrew Puk,640462
-Cal Quantrill,615698
-Jose Quijada,650671
-Roman Quinn,596451
-Jose Quintana,500779
-Tanner Rainey,663432
-Erasmo Ramirez,541640
-Hanley Ramirez,434670
-Harold Ramirez,623912
-Juan Ramirez,500724
-Jose Ramirez,608070
-Neil Ramirez,519166
-Nicholas Ramirez,598286
-Noe Ramirez,598287
-Yefry Ramirez,606162
-Edubray Ramos,591693
-Wilson Ramos,467092
-Matthew Ramsey,543677
-Rangel Ravelo,592660
-Robert Ray,592662
-Raudy Read,600466
-Jacob Realmuto,592663
-William Reddick,502210
-Andrew Reed,607223
-Cody Reed,642003
-Michael Reed,605439
-Sean Reid-Foley,656887
-Zachary Reininger,643617
-Anthony Rendon,543685
-Dustin Renfroe,592669
-Luis Rengifo,650859
-Alexander Reyes,621052
-Franmil Reyes,614177
-Gerardo Reyes,622103
-Pablo Reyes,622569
-Victor Reyes,622682
-Bryan Reynolds,668804
-Mark Reynolds,448602
-Jacob Rhame,642008
-Clayton Richard,453385
-Trevor Richards,670950
-Joseph Rickard,572073
-Joshua Riddle,595375
-Michael Riley,663586
-Edwin Rios,621458
-Yacksel Rios,605441
-Rene Rivera,425784
-Yadiel Rivera,592680
-Anthony Rizzo,519203
-Tanner Roark,543699
-Daniel Robertson,621002
-David Robertson,502085
-Drew Robinson,592685
-Hansel Robles,570663
-Victor Robles,645302
-Brady Rodgers,572086
-Brendan Rodgers,663898
-Fernando Rodney,407845
-Carlos Rodon,607074
-Ivan Rodriguez,605446
-Eduardo Rodriguez,593958
-Jefry Rodriguez,622446
-Jose Rodriguez,642578
-Richard Rodriguez,593144
-Ronny Rodriguez,500135
-Sean Rodriguez,446481
-Chaz Roe,475054
-Jacob Rogers,668670
-Joshua Rogers,642028
-Taylor Rogers,573124
-Tyler Rogers,643511
-Joshua Rojas,668942
-Miguel Rojas,500743
-Jordan Romano,605447
-Salvatore Romano,607219
-Fernando Romero,622864
-Austin Romine,519222
-Sergio Romo,489265
-Hector Rondon,444468
-Jose Rondon,602922
-Adonis Rosa,650738
-German Rosario,642708
-Eddie Rosario,592696
-Randy Rosario,600968
-Trevor Rosenthal,572096
-Joseph Ross,605452
-Tyson Ross,475115
-Zachary Rosscup,573127
-Jose Ruiz,614179
-Rio Ruiz,547004
-Nicholas Rumbelow,592705
-Christopher Rusin,543734
-Addison Russell,608365
-Kyle Ryan,594986
-Hyun-Jin Ryu,547943
-Carsten Sabathia,282332
-Casey Sadler,594987
-Connor Sadzeck,592712
-Tyler Saladino,573135
-Noel Salas,477569
-Daniel Salazar,517593
-Christopher Sale,519242
-Jeffrey Samardzija,502188
-Adrian Sampson,592716
-Aaron Sanchez,592717
-Adrian Sanchez,506703
-Anibal Sanchez,434671
-Gary Sanchez,596142
-Yolmer Sanchez,570560
-Pablo Sandoval,467055
-Patrick Sandoval,663776
-Miguel Sano,593934
-Carlos Santana,467793
-Daniel Santana,542454
-Dennis Santana,642701
-Domingo Santana,570267
-Ervin Santana,429722
-Anthony Santander,623993
-Hector Santiago,502327
-Joshua Sborz,622250
-Scott Schebler,594988
-Maxwell Scherzer,453286
-Brian Schlitter,489295
-Jonathan Schoop,570731
-John Schreiber,670167
-Jaime Schultz,621289
-Kyle Schwarber,656941
-Frank Schwindel,643524
-Robert Scott,582494
-Tanner Scott,656945
-Tayler Scott,605463
-Corey Seager,608369
-Kyle Seager,572122
-Jean Segura,516416
-Samuel Selman,572125
-Marcus Semien,543760
-Antonio Senzatela,622608
-Nicholas Senzel,669222
-Pedro Severino,600474
-Paul Sewald,623149
-Justin Shafer,596101
-Bryan Shaw,543766
-Christopher Shaw,622046
-Travis Shaw,543768
-Michael Shawaryn,642067
-Justus Sheffield,656954
-James Shepherd,605469
-Jimmie Sherfy,642073
-Matthew Shoemaker,533167
-Chasen Shreve,592741
-Jack Shuck,543776
-Magneuris Sierra,642423
-Andrelton Simmons,592743
-Lucas Sims,608371
-Tony Sipp,448609
-Chance Sisco,642082
-Tyler Skaggs,572140
-Eric Skoglund,607215
-Matthew Skole,605474
-Austin Slater,596103
-Aaron Slegers,642083
-Devin Smeltzer,656970
-John Smith Jr,596105
-Burch Smith,572143
-Caleb Smith,592761
-Dominic Smith,642086
-Joseph Smith,501925
-Joshua Smith,605479
-Kevan Smith,607345
-Mallex Smith,605480
-William Smith,669257
-Justin Smoak,475253
-Todd Smyly,592767
-Cy Sneed,605482
-Blake Snell,605483
-Chad Sobotka,656977
-Eric Sogard,519299
-Nicholas Solak,669256
-Donovan Solano,456781
-Yangervis Solarte,500208
-Jorge Soler,624585
-Joakim Soria,465657
-Michael Soroka,647336
-Edmundo Sosa,624641
-Gregory Soto,642397
-Juan Soto,665742
-Cory Spangenberg,605486
-Glenn Sparkman,642098
-George Springer,543807
-Jeffrey Springs,605488
-Kenton St. John,657766
-Jacob Stallings,607732
-Eric Stamets,608715
-Craig Stammen,489334
-Ryne Stanek,592773
-Giancarlo Stanton,519317
-Derek Starling,605490
-Cody Stashak,664054
-Max Stassi,545358
-Joshua Staumont,622251
-Andrew Steckenrider,608716
-Robert Stephenson,596112
-Andrew Stevenson,664057
-Brock Stewart,592779
-Christin Stewart,621514
-Demetrius Stewart,621466
-Kohl Stewart,640464
-Robert Stock,476594
-Trevor Story,596115
-Matthew Strahm,621381
-Daniel Straily,573185
-Stephen Strasburg,544931
-Christopher Stratton,608717
-Myles Straw,664702
-Hunter Strickland,519326
-Thomas Stripling,548389
-Marcus Stroman,573186
-Pedro Strop,467008
-Garrett Stubbs,596117
-Daniel Stumpf,621385
-Andrew Suarez,605498
-Eugenio Suarez,553993
-Jose Suarez,660761
-Ranger Suarez,624133
-Jesus Sucre,491696
-Wander Suero,593833
-Brent Suter,608718
-Ichiro Suzuki,400085
-Kurt Suzuki,435559
-James Swanson,621020
-Erik Swanson,657024
-Anthony Swarzak,461872
-Blake Swihart,596119
-Noah Syndergaard,592789
-Jameson Taillon,592791
-Masahiro Tanaka,547888
-Raimel Tapia,606132
-Stephen Tarpley,605501
-Dillon Tate,622253
-Fernando Tatis,665487
-Michael Tauchman,643565
-Beau Taylor,607333
-Christopher Taylor,621035
-Josh Taylor,657031
-Michael Taylor,572191
-Julio Teheran,527054
-Ruben Tejada,514913
-Ryan Tellez,642133
-Dennis Tepera,572193
-Matthew Thaiss,642136
-Eric Thames,519346
-Lane Thomas,657041
-Tyler Thornburg,592804
-Trent Thornton,663423
-Lewis Thorpe,626929
-Charles Tilson,605508
-Jesus Tinoco,622786
-Yasmany Tomas,630111
-Joshua Tomlin,458708
-Abraham Toro,647351
-Carlos Torres,448614
-Gleyber Torres,650402
-Dany Toussaint,657053
-Wilfredo Tovar,541600
-Samuel Travis,607752
-Blake Treinen,595014
-Jose Trevino,624431
-Lou Trivino,642152
-Nicholas Tropeano,607374
-Michael Trout,545361
-Mark Trumbo,444432
-Cole Tucker,657061
-Kyle Tucker,663656
-Samuel Tuivailala,592815
-Troy Tulowitzki,453064
-Spencer Turnbull,605513
-Justin Turner,457759
-Trea Turner,607208
-Duane Underwood,621249
-Justin Upton,457708
-Jose Urena,570632
-Richard Urena,620446
-Julio Urias,628711
-Luis Urias,649966
-Jose Urquidy,664353
-Giovanny Urshela,570482
-Patrick Valaika,642162
-Framber Valdez,664285
-Phillips Valdez,570488
-Breyvic Valera,591971
-Josh VanMeter,642165
-Ildemaro Vargas,545121
-Jason Vargas,450306
-Andrew Vasquez,607755
-Christian Vazquez,543877
-Felipe Vazquez,553878
-Vincent Velasquez,592826
-Andrew Velazquez,623205
-Hector Velazquez,584171
-Patrick Venditte,519381
-Jonathan Venters,458924
-Alex Verdugo,657077
-Drew VerHagen,572403
-Justin Verlander,434378
-Thyago Vieira,600986
-Jonathan Villar,542340
-Meibrys Viloria,650619
-Nicholas Vincent,543883
-Arodys Vizcaino,527055
-Daniel Vogelbach,596129
-Stephen Vogt,519390
-Louis Voit,572228
-Edinson Volquez,450172
-Austin Voth,608723
-Joseph Votto,458015
-Michael Wacha,608379
-LaMonte Wade,664774
-Tyler Wade,642180
-Jacob Waguespack,621097
-Adam Wainwright,425794
-Marcus Walden,519393
-Mitchell Walding,605520
-Christian Walker,572233
-Jeremy Walker,668683
-Neil Walker,435522
-Chad Wallach,595453
-Jared Walsh,665120
-Wei-Chung Wang,623913
-Joseph Ward,621493
-Adam Warren,476589
-Anthony Watson,453265
-Luke Weaver,596133
-Jacob Webb,657097
-Logan Webb,657277
-Jon Webb,643778
-James Weber,543901
-Carl Webster,543903
-Jeffrey Wendelken,605525
-Joseph Wendle,621563
-Zachary Wheeler,554430
-Brian White,643603
-Rowan Wick,592858
-Bradley Wieck,623364
-Matthew Wieters,446308
-Aaron Wilkerson,658792
-Stephen Wilkerson,592859
-Austen Williams,657117
-Devin Williams,642207
-Mason Williams,592863
-Billy Williams,608384
-Taylor Williams,592865
-Trevor Williams,592866
-Johnathan Williamson,607776
-William Wilson,543935
-Robert Wilson,435064
-Bryse Wilson,669060
-Justin Wilson,458677
-Anthony Wingenter,622259
-Jesse Winker,608385
-Daniel Winkler,595465
-Patrick Wisdom,621550
-Matthew Wisler,605538
-Nicholas Wittgren,621295
-Randall Wojciechowski,592879
-Anthony Wolters,547172
-Kolten Wong,543939
-Robert Wood,622072
-Hunter Wood,621056
-Brandon Woodruff,605540
-Brandon Workman,519443
-Matt Wotherspoon,642226
-Kyle Wright,657140
-Dennis Wright Jr.,605541
-Steven Wright,453214
-Robert Wynns,642851
-James Yacabonis,642231
-Jordan Yamamoto,657141
-Ryan Yarbrough,642232
-Eric Yardley,642233
-Michael Yastrzemski,573262
-Kirby Yates,489446
-Christian Yelich,592885
-Gabriel Ynoa,593679
-Huascar Ynoa,660623
-Alexander Young,622065
-Mark Zagunis,657145
-Daniel Zamora,623354
-Bernardo Zavala,664874
-Timothy Zeuch,643615
-Kyle Zimmer,622092
-Ryan Zimmerman,475582
-Jordan Zimmermann,519455
-Benjamin Zobrist,450314
-Michael Zunino,572287
+* Fernando Abad 472551
+* Bryan Abreu 650556
+* Jose Abreu 547989
+* Ronald Acuna 660670
+* Jason Adam 592094
+* Willy Adames 642715
+* Austin Adams 542866
+* Chance Adams 664856
+* Matthew Adams 571431
+* Jim Adduci 451192
+* Ehire Adrianza 501303
+* Dario Agrazal 642607
+* Jesus Aguilar 542583
+* Nicholas Ahmed 605113
+* Ruben Alaniz 595798
+* Matthew Albers 458006
+* Hanser Alberto 593643
+* Ozhaino Albies 645277
+* Sandy Alcantara 645261
+* Victor Alcantara 622505
+* Scott Alexander 518397
+* Tyler Alexander 641302
+* Jorge Alfaro 595751
+* Anthony Alford 546990
+* Kolby Allard 663465
+* Austin Allen 664119
+* Cody Allen 592102
+* Greg Allen 656185
+* Logan Allen 663531
+* Abraham Almonte 501659
+* Yency Almonte 622075
+* Reinaldo Almora 546991
+* Peter Alonso 624413
+* Yonder Alonso 475174
+* Daniel Altavilla 656186
+* Aaron Altherr 571437
+* Jose Altuve 514888
+* Jose Alvarado 621237
+* Jose Alvarez 501625
+* Yordan Alvarez 670541
+* Adbert Alzolay 640470
+* Brett Anderson 474463
+* Brian Anderson 605119
+* Robert Anderson 502624
+* Cody Anderson 594736
+* Andrew Anderson 623454
+* Justin Anderson 605121
+* Nick Anderson 623433
+* Shaun Anderson 641312
+* Tanner Anderson 664196
+* Timothy Anderson 641313
+* Tyler Anderson 542881
+* Matthew Andriese 542882
+* Elvis Andrus 462101
+* Miguel Andujar 609280
+* Aristides Aquino 606157
+* Victor Arano 644364
+* Pedro Araujo 606478
+* Christopher Archer 502042
+* Orlando Arcia 606115
+* Nolan Arenado 571448
+* Rogelio Armenteros 660494
+* Shawn Armstrong 542888
+* Randy Arozarena 668227
+* Luis Arraez 650333
+* Jacob Arrieta 453562
+* Christian Arroyo 624414
+* Humberto Arteaga 600858
+* Willians Astudillo 553902
+* Christopher Austin 592122
+* Abiatal Avelino 623214
+* Alexander Avila 488671
+* Pedro Avila 658648
+* Luis Avilan 501593
+* Harrison Bader 664056
+* Ednel Baez 595879
+* Michel Baez 673258
+* Pedro Baez 520980
+* Sandy Baez 622783
+* David Bailey 456701
+* Manuel Banuelos 544365
+* Luke Bard 572703
+* Scott Barlow 605130
+* Austin Barnes 605131
+* Jacob Barnes 606930
+* Matthew Barnes 598264
+* Anthony Barnette 501817
+* Tucker Barnhart 571466
+* Kyle Barraclough 607457
+* Franklin Barreto 620439
+* Jake Barrett 545332
+* Jaime Barria 642545
+* Tyler Bashlor 641341
+* Anthony Bass 542914
+* Christopher Bassitt 605135
+* Trevor Bauer 545333
+* Jakob Bauers 641343
+* Gerson Bautista 639373
+* Matthew Beaty 607461
+* James Beckham 493596
+* Timothy Beckham 542921
+* David Bednar 670280
+* Cameron Bedrosian 592135
+* Tyler Beede 595881
+* Jalen Beeks 656222
+* Joshua Bell 605137
+* Cody Bellinger 641355
+* Brandon Belt 474832
+* Anthony Bemboom 621532
+* Andrew Benintendi 643217
+* Travis Bergen 664157
+* Jose Berrios 621244
+* Jonathon Berti 542932
+* Chad Bettis 518452
+* Markus Betts 605141
+* Joseph Biagini 607352
+* Bo Bichette 666182
+* Jesse Biddle 592145
+* Shane Bieber 669456
+* Cavan Biggio 624415
+* Gregory Bird 595885
+* Ronald Bird 613317
+* Braden Bishop 623323
+* Tyson Blach 621389
+* Raymond Black 605143
+* Paul Blackburn 621112
+* Charles Blackmon 453568
+* Alessandre Blandino 607468
+* Michael Blazek 518468
+* Richard Bleier 542947
+* Jerry Blevins 460283
+* Xander Bogaerts 593428
+* Ronald Bolanos 671790
+* Skye Bolt 621450
+* Jorge Bonifacio 593528
+* Ryan Borucki 621366
+* Jeffrey Boshers 542953
+* David Bote 623520
+* Justin Bour 571506
+* Peter Bourjos 488721
+* James Bourque 630263
+* Matthew Bowman 621199
+* Bradley Boxberger 502202
+* Matthew Boyd 571510
+* Brad Brach 542960
+* Chasen Bradford 607473
+* Jackie Bradley Jr. 598265
+* Archie Bradley 605151
+* Bobby Bradley 656252
+* Michael Brantley 488726
+* Robert Brantly 542963
+* Ryan Brasier 518489
+* Steven Brault 643230
+* Ryan Braun 460075
+* John Brebbia 605154
+* Alexander Bregman 608324
+* Brandon Brennan 592165
+* Colten Brewer 605155
+* Austin Brice 592169
+* Jeff Brigham 656257
+* Lewis Brinson 621446
+* Socrates Brito 593647
+* Zackary Britton 502154
+* Aaron Brooks 605156
+* Michael Brosseau 670712
+* Seth Brown 664913
+* Keon Broxton 542979
+* Jay Bruce 457803
+* Kristopher Bryant 592178
+* Clay Buchholz 453329
+* Ryan Buchter 488748
+* Walker Buehler 621111
+* Madison Bumgarner 518516
+* Aaron Bummer 607481
+* Dylan Bundy 605164
+* Nicholas Burdi 595897
+* Brock Burke 656271
+* Corbin Burnes 669203
+* Ryan Burr 621114
+* Andrew Butera 460077
+* Ty Buttrey 621142
+* Byron Buxton 621439
+* Asdrubal Cabrera 452678
+* Genesis Cabrera 650893
+* Melky Cabrera 466320
+* Jose Cabrera 408234
+* Trevor Cahill 502239
+* Lorenzo Cain 456715
+* Kole Calhoun 594777
+* Willie Calhoun 641432
+* Johan Camargo 622666
+* Jeimer Candelario 600869
+* Mark Canha 592192
+* Griffin Canning 656288
+* Robinson Cano 429664
+* Matthew Carasiti 571539
+* Victor Caratini 605170
+* Shane Carle 641438
+* Darrell Carpenter 502304
+* Matthew Carpenter 572761
+* Ryan Carpenter 543001
+* Carlos Carrasco 471911
+* Curtis Casali 592200
+* Andrew Cashner 488768
+* Nicholas Castellanos 592206
+* Diego Castillo 650895
+* Jose Castillo 620454
+* Luis Castillo 622491
+* Welington Castillo 456078
+* Wilkin Castillo 446868
+* Harold Castro 605612
+* Jason Castro 488771
+* Miguel Castro 612434
+* Starlin Castro 516770
+* Willi Castro 650489
+* Andrew Cave 595909
+* Dylan Cease 656302
+* Xavier Cedeno 458584
+* Francisco Cervelli 465041
+* Luis Cessa 570666
+* Jhoulys Chacin 468504
+* Andrew Chafin 605177
+* Yu-Cheng Chang 644374
+* Albertin Chapman 547973
+* Matt Chapman 656305
+* Jon Chargois 608638
+* Tyler Chatwood 543022
+* Jesse Chavez 445926
+* Michael Chavis 656308
+* Wei-Yin Chen 612672
+* Robinson Chirinos 455139
+* Yonny Chirinos 630023
+* Ji-Man Choi 596847
+* Shin-Soo Choo 425783
+* Adam Cimber 643256
+* Steven Cishek 518553
+* Jose Cisnero 542585
+* Nicholas Ciuffo 624419
+* Aaron Civale 650644
+* Taylor Clarke 664199
+* Emmanuel Clase 661403
+* Alexander Claudio 592222
+* Michael Clevinger 605182
+* Tyler Clippard 461325
+* Alexander Cobb 502171
+* Andrew Cole 595918
+* Gerrit Cole 543037
+* Taylor Cole 518566
+* Timothy Collins 525768
+* Zachary Collins 641470
+* Alexander Colome 517008
+* Michael Conforto 624424
+* Adam Conley 543045
+* Willson Contreras 575929
+* Samuel Coonrod 656322
+* Garrett Cooper 643265
+* Patrick Corbin 571578
+* Ryan Cordell 641477
+* Franchy Cordero 614173
+* Jimmy Cordero 622772
+* Carlos Correa 621043
+* Nestor Cortes Jr. 641482
+* Ryan Court 606956
+* Dylan Covey 592229
+* Zachary Cozart 446359
+* Dylan Cozens 622226
+* Brandon Crawford 543063
+* John Crawford 641487
+* Stefan Crichton 592233
+* Kyle Crick 605195
+* Christopher Cron 543068
+* Kevin Cron 605196
+* Nelson Cruz 443558
+* Noel Cuevas 571595
+* Charles Culberson 518586
+* John Curtiss 595928
+* Cheslor Cuthbert 596144
+* Travis dArnaud 518595
+* David Dahl 621311
+* Yu Darvish 506433
+* Zachary Davies 605200
+* Austin Davis 656354
+* Christopher Davis 448801
+* Jonathan Davis 641505
+* Khris Davis 501981
+* Rajai Davis 434658
+* William Davis 606959
+* Taylor Davis 543089
+* Wade Davis 451584
+* Grant Dayton 594795
+* Yonathan Daza 602074
+* Chase De Jong 608328
+* Jose De Leon 592254
+* Enyel De Los Santos 660853
+* Austin Dean 621573
+* Jacob deGrom 594798
+* Paul DeJong 657557
+* Miguel Del Pozo 600887
+* Nicholas Delmonico 547170
+* Travis Demeritte 641513
+* Daniel Descalso 518614
+* Anthony DeSclafani 543101
+* Delino DeShields 592261
+* Ian Desmond 435622
+* Odrisamer Despaigne 628333
+* Ross Detwiler 446321
+* Christopher Devenski 606965
+* Rafael Devers 646240
+* Aledmys Diaz 649557
+* Edwin Diaz 621242
+* Elias Diaz 553869
+* Isan Diaz 656371
+* Jairo Diaz 545064
+* Miguel Diaz 622766
+* Yandy Diaz 650490
+* Yennsy Diaz 660546
+* Alexander Dickerson 543105
+* McKenzie Dickerson 572816
+* Phillip Diehl 670426
+* Jacob Diekman 518617
+* Derek Dietrich 518618
+* Wilmer Difo 594694
+* Nicholas Dini 664926
+* Brandon Dixon 641525
+* Randy Dobnak 677976
+* Seranthony Dominguez 622554
+* Joshua Donaldson 518626
+* Sean Doolittle 448281
+* Kyle Dowdy 664871
+* James Dozier 572821
+* Hunter Dozier 641531
+* Oliver Drake 543118
+* Brandon Drury 592273
+* Mauricio Dubon 643289
+* Lucas Duda 446263
+* Tyler Duffey 608648
+* Daniel Duffy 518633
+* Matthew Duffy 622110
+* Steven Duggar 621453
+* Robert Dugger 667498
+* Zachary Duke 435043
+* Ryan Dull 623430
+* Michael Dunn 445197
+* Jon Duplantier 641541
+* Montana DuRapau 657566
+* Adam Duvall 594807
+* Jarrod Dyson 502481
+* Samuel Dyson 473879
+* Ryan Eades 592280
+* Adam Eaton 594809
+* Thomas Edman 669242
+* Carl Edwards 605218
+* Jonathan Edwards 457754
+* Zachary Eflin 621107
+* Jerad Eickhoff 595191
+* Roenis Elias 606273
+* Christopher Ellis 595939
+* Jacob Elmore 518653
+* Edwin Encarnacion 429665
+* Adam Engel 641553
+* Nathan Eovaldi 543135
+* Robert Erlin 572362
+* Phillip Ervin 640447
+* Eduardo Escobar 500871
+* Luis Escobar 650813
+* Thomas Eshelman 664045
+* Carlos Estevez 608032
+* Marco Estrada 462136
+* Thairo Estrada 642731
+* Peter Fairbanks 664126
+* Jeurys Familia 544727
+* Jacob Faria 607188
+* George Farmer 571656
+* James Farmer 571657
+* Luke Farrell 608652
+* Erick Fedde 607200
+* Timothy Federowicz 543148
+* Ryan Feierabend 456387
+* Michael Feliz 593140
+* Caleb Ferguson 657571
+* Jose Fernandez 622774
+* Junior Fernandez 658551
+* Matthew Festa 670036
+* Michael Fiers 571666
+* Heath Fillmyer 641571
+* Derek Fisher 605233
+* Jack Flaherty 656427
+* Ryan Flaherty 475247
+* David Fletcher 664058
+* Christopher Flexen 623167
+* Wilmer Flores 527038
+* Dylan Floro 571670
+* Cole Flowers 452095
+* Brian Flynn 543169
+* Michael Foltynewicz 592314
+* Wilmer Font 521655
+* Michael Ford 645801
+* John Forsythe 523253
+* William Fowler 451594
+* Jake Fraley 641584
+* Tyler France 664034
+* Maikel Franco 596748
+* Caleb Frare 621350
+* Adam Frazier 624428
+* Clint Frazier 640449
+* Todd Frazier 453943
+* Kyle Freeland 607536
+* Frederick Freeman 518692
+* Michael Freeman 502273
+* Samuel Freeman 518693
+* David Freese 501896
+* David Freitas 571679
+* Max Fried 608331
+* Jace Fry 605240
+* Paul Fry 643316
+* Josh Fuentes 658069
+* Carson Fulmer 608334
+* Andrew Gagnon 543193
+* Rocky Gale 502570
+* Cameron Gallagher 595956
+* Giovanny Gallegos 606149
+* Zachary Gallen 668678
+* Joseph Gallo 608336
+* Isaac Galloway 543194
+* Freddy Galvis 520471
+* Benjamin Gamel 592325
+* John Gant 607231
+* Aramis Garcia 605244
+* Avisail Garcia 541645
+* Bryan Garcia 650530
+* Edgar Garcia 658305
+* Greg Garcia 594824
+* Jarlin Garcia 606424
+* Leury Garcia 544725
+* Luis Garcia 472610
+* Joshua Garcia 670329
+* Robel Garcia 596825
+* Yimi Garcia 554340
+* Brett Gardner 458731
+* Kyle Garlick 664247
+* Dustin Garneau 572863
+* Amir Garrett 607237
+* Reed Garrett 657585
+* Ryan Garton 623439
+* Mitchell Garver 641598
+* Kevin Gausman 592332
+* Samuel Gaviglio 543208
+* Cory Gearrin 518715
+* Ryan Gennett 571697
+* Michael Gerber 595222
+* Domingo German 593334
+* Ian Gibaut 664139
+* Kyle Gibson 502043
+* Kenneth Giles 571704
+* Sean Gilmartin 543219
+* Kevin Ginkel 656464
+* Lucas Giolito 608337
+* Mychal Givens 571710
+* Tyler Glasnow 607192
+* Zachary Godley 643327
+* Ryan Goins 572365
+* Paul Goldschmidt 502671
+* Yan Gomes 543228
+* Carlos Gomez 460576
+* Jeanmar Gomez 491646
+* Anthony Gonsolin 664062
+* Marco Gonzales 594835
+* Carlos Gonzalez 471865
+* Alexander Gonzalez 592346
+* Erik Gonzalez 570481
+* Giovany Gonzalez 461829
+* Marwin Gonzalez 503556
+* Cartier Goodrum 592348
+* Brian Goodwin 571718
+* Nicholas Goody 580792
+* Alex Gordon 460086
+* Devaris Gordon 543829
+* Terrance Gore 605253
+* Philip Gosselin 594838
+* Trevor Gott 641627
+* Matthew Grace 594840
+* Yasmani Grandal 518735
+* Curtis Granderson 434158
+* Brusdar Graterol 660813
+* Juan Graterol 492802
+* Jonathan Gray 592351
+* Sonny Gray 543243
+* Chad Green 643338
+* Zach Green 608339
+* Shane Greene 572888
+* Lucas Gregerson 502381
+* Mariekson Gregorius 544369
+* Grayson Greiner 606988
+* Donald Greinke 425844
+* Randal Grichuk 545341
+* Trenton Grisham 663757
+* Robert Grossman 543257
+* Zac Grotz 665093
+* Robert Gsellman 607229
+* Reymin Guduan 594056
+* Deolis Guerra 500610
+* Javier Guerra 642770
+* Luis Guerra 457915
+* Junior Guerra 448855
+* Vladimir Guerrero Jr. 665489
+* Tayron Guerrero 594027
+* Christopher Guerrieri 605260
+* Taylor Guilbeau 607555
+* Luis Guillorme 641645
+* Lourdes Gurriel Jr. 666971
+* Yulieski Gurriel 493329
+* Jandel Gustave 594311
+* Kelvin Gutierrez 642721
+* Ronald Guzman 608597
+* Jedd Gyorko 576397
+* Eric Haase 606992
+* Josh Hader 623352
+* Samuel Haggerty 664059
+* David Hale 571735
+* Matthew Hall 664180
+* Colbert Hamels 430935
+* Billy Hamilton 571740
+* John Hammer 670456
+* Garrett Hampson 641658
+* Bradley Hand 543272
+* Mitchell Haniger 571745
+* Alen Hanson 593700
+* Ian Happ 664023
+* James Happ 457918
+* Blaine Hardy 543278
+* Bryce Harper 547180
+* Ryne Harper 607560
+* William Harris 501789
+* Joshua Harrison 543281
+* Donnie Hart 643354
+* Geoffery Hartlieb 664129
+* Hunter Harvey 640451
+* Joseph Harvey 642840
+* Matthew Harvey 518774
+* Adam Haseley 656514
+* Ryon Healy 592387
+* Andrew Heaney 571760
+* Taylor Hearn 621368
+* Adeiny Hechavarria 588751
+* Austin Hedges 595978
+* Scott Heineman 595981
+* Jeremy Hellickson 476451
+* Ryan Helsley 664854
+* Richard Hembree 592390
+* Kyle Hendricks 543294
+* Liam Hendriks 521230
+* Guillermo Heredia 628338
+* Jimmy Herget 623474
+* Michael Hermosillo 641684
+* Cesar Hernandez 514917
+* Darwinzon Hernandez 650382
+* David Hernandez 456696
+* Elieser Hernandez 622694
+* Enrique Hernandez 571771
+* Felix Hernandez 433587
+* Gorkys Hernandez 491676
+* Jonathan Hernandez 642546
+* Marco Hernandez 593523
+* Teoscar Hernandez 606192
+* Kelvin Herrera 516969
+* Odubel Herrera 546318
+* Rosell Herrera 594011
+* Christopher Herrmann 543302
+* David Hess 605276
+* Jason Heyward 518792
+* Aaron Hicks 543305
+* John Hicks 543308
+* Jordan Hicks 663855
+* Kyle Higashioka 543309
+* Trevor Hildenberger 657610
+* Richard Hill 448179
+* Timothy Hill 657612
+* Samuel Hilliard 656541
+* Yoshihisa Hirano 673633
+* Keston Hiura 669374
+* Jeffrey Hoffman 656546
+* John Holaday 592407
+* Jonathan Holder 656547
+* Derek Holland 502706
+* Gregory Holland 518813
+* Clayton Holmes 605280
+* Brock Holt 571788
+* Rhys Hoskins 656555
+* Eric Hosmer 543333
+* Adrian Houser 605288
+* Sam Howard 607572
+* James Hoyt 624586
+* Wei-Chieh Huang 658791
+* Dakota Hudson 641712
+* Daniel Hudson 543339
+* William Hughes 453172
+* Nicholas Hundley 460026
+* Raymond Hunter 488984
+* Christopher Iannetta 455104
+* Jose Iglesias 578428
+* Raisel Iglesias 628452
+* Ender Inciarte 542255
+* Cole Irvin 608344
+* Alex Jackson 656577
+* Drew Jackson 623515
+* Edwin Jackson 429719
+* Randy Jackson 543351
+* Luke Jackson 592426
+* Joshua James 657624
+* Travis Jankowski 608671
+* Daniel Jansen 643376
+* Kenley Jansen 445276
+* Jonathan Jay 445055
+* Jeremy Jeffress 502026
+* Daniel Jennings 543359
+* Williams Jerez 605301
+* Jake Jewell 657228
+* Eduardo Jimenez 621592
+* Eloy Jimenez 650391
+* Joe Jimenez 641729
+* Connor Joe 656582
+* Christopher Johnson 598271
+* Daniel Johnson 597113
+* Adam Jones 430945
+* JaCoby Jones 592444
+* Nathan Jones 518858
+* Caleb Joseph 543376
+* Corban Joseph 543377
+* Matthew Joyce 459964
+* Aaron Judge 592450
+* Jakob Junis 596001
+* Ariel Jurado 642558
+* Thomas Kahnle 592454
+* Jung Ho Kang 628356
+* Nathan Karns 501992
+* Keone Kela 605309
+* Brad Keller 641745
+* Kyle Keller 664918
+* Mitch Keller 656605
+* Shawn Kelley 518875
+* Trevor Kelley 665001
+* Carson Kelly 608348
+* Joseph Kelly 523260
+* Kenneth Kelly 518876
+* Matthew Kemp 461314
+* Anthony Kemp 643393
+* Howie Kendrick 435062
+* Ian Kennedy 453178
+* Maximilian Kepler 596146
+* Clayton Kershaw 477132
+* Dallas Keuchel 572971
+* Carter Kieboom 666198
+* Kevin Kiermaier 595281
+* Yusei Kikuchi 579328
+* Craig Kimbrel 518886
+* Isiah Kiner-Falefa 643396
+* Scott Kingery 664068
+* Nicholas Kingham 592468
+* Tyler Kinley 641755
+* Ian Kinsler 435079
+* Brandon Kintzler 445213
+* Jason Kipnis 543401
+* Andrew Kittredge 552640
+* Branden Kline 571858
+* Corey Kluber 446372
+* Andrew Knapp 595284
+* Andrew Knizner 668800
+* Matthew Koch 571863
+* Adam Kolarek 592473
+* Kevin Kramer 596012
+* Erik Kratz 456124
+* Joel Kuhnel 669270
+* Thomas La Stella 600303
+* Juan Lagares 501571
+* Brady Lail 621078
+* Travis Lakins 664042
+* Jake Lamb 571875
+* Peter Lambert 663567
+* Dinelson Lamet 659275
+* Eric Lauer 641778
+* Ramon Laureano 657656
+* Ryan Lavarnway 543432
+* Derek Law 571882
+* Michael Leake 502190
+* Wade LeBlanc 453281
+* Jose Leclerc 600917
+* David LeMahieu 518934
+* Sandy Leon 506702
+* Dominic Leone 608678
+* Jonathan Lester 452657
+* Domingo Leyba 642736
+* Tzu-Wei Lin 624407
+* Francisco Lindor 596019
+* Francisco Liriano 434538
+* Zack Littell 641793
+* Edward Lively 594902
+* Jonathan Loaisiga 642528
+* Timothy Locastro 641796
+* Andrew Lockett 621141
+* Shedric Long 643418
+* Evan Longoria 446334
+* Timothy Lopes 621005
+* Jorge Lopez 605347
+* Nicholas Lopez 670032
+* Pablo Lopez 641154
+* Reynaldo Lopez 625643
+* Yoan Lopez 661255
+* Michael Lorenzen 547179
+* Aaron Loup 571901
+* Richard Lovelady 663992
+* Brandon Lowe 664040
+* David Lowe 663993
+* Joshua Lucas 572998
+* Joseph Lucchesi 664192
+* Elvis Luciano 672773
+* Jonathan Lucroy 518960
+* Dawel Lugo 608475
+* Jacob Lugo 607625
+* Jordan Luplow 656669
+* Gavin Lux 666158
+* Jordan Lyles 543475
+* Michael Lynn 458681
+* Tyler Lyons 544928
+* Manuel Machado 592518
+* Kenta Maeda 628317
+* Matthew Magill 543483
+* Tyler Mahle 641816
+* Michael Mahtook 543484
+* Luke Maile 571912
+* Martin Maldonado 455117
+* Sean Manaea 640455
+* Joseph Mancini 641820
+* Joseph Mantiply 573009
+* Dillon Maples 596027
+* Nicholas Margevicius 676606
+* Manuel Margot 622534
+* Jacob Marisnick 545350
+* Nicholas Markakis 455976
+* Parker Markel 571917
+* German Marquez 608566
+* Deven Marrero 571918
+* Evan Marshall 605359
+* Ketel Marte 606466
+* Starling Marte 516782
+* Brett Martin 656685
+* Christopher Martin 455119
+* Corbin Martin 656686
+* Jason Martin 641829
+* Leonys Martin 547982
+* Richard Martin 621006
+* Russell Martin 431145
+* Carlos Martinez 593372
+* Julio Martinez 502110
+* Jose Martinez 500874
+* Nicholas Martini 605361
+* Jeffery Mathis 425772
+* Phillip Maton 664208
+* Steven Matz 571927
+* Dustin May 669160
+* Trevor May 543507
+* Cameron Maybin 457727
+* Michael Mayers 594577
+* David Mayfield 608686
+* Timothy Mayza 641835
+* Nomar Mazara 608577
+* Chris Mazza 607391
+* Ryan McBroom 643436
+* Brian McCann 435263
+* James McCann 543510
+* Kevin McCarthy 641838
+* Reginald McClain 596035
+* Andrew McCutchen 457705
+* Timothy McFarland 519008
+* Jacob McGee 459429
+* Kyle McGowin 641851
+* Reese McGuire 624512
+* Collin McHugh 543521
+* Brendan McKay 656713
+* David McKay 641853
+* William McKinney 641856
+* Ryan McMahon 641857
+* Jeff McNeil 643446
+* Alex McRae 656725
+* Austin Meadows 640457
+* John Means 607644
+* Adalberto Mejia 606167
+* Francisco Mejia 642336
+* Mark Melancon 453343
+* Timothy Melville 543532
+* Daniel Mendick 664901
+* Conner Menez 669214
+* Daniel Mengden 596043
+* Oscar Mercado 640458
+* Jordy Mercer 474568
+* Whitley Merrifield 593160
+* Keynan Middleton 641871
+* Miles Mikolas 571945
+* Wade Miley 489119
+* Andrew Miller 453192
+* Bradley Miller 543543
+* Justin Miller 502522
+* Shelby Miller 571946
+* Alec Mills 621219
+* Hoby Milner 571948
+* Tomaso Milone 543548
+* Juan Minaya 573668
+* Michael Minor 501985
+* Alex Minter 621345
+* Yadier Molina 425877
+* Yoan Moncada 660162
+* Raul Mondesi 609275
+* Francelis Montas 593423
+* Rafael Montero 606160
+* Michael Montgomery 543557
+* Andrew Moore 621058
+* Dylan Moore 664238
+* Matthew Moore 519043
+* Kendrys Morales 434778
+* Colin Moran 592567
+* Adrian Morejon 670970
+* Mitchell Moreland 519048
+* Adam Morgan 605388
+* Michael Morin 573046
+* Max Moroff 621559
+* Reyes Moronta 606625
+* Justis Morrison 489149
+* Charles Morton 450203
+* Michael Moustakas 519058
+* Boyce Mullins 656775
+* Maxwell Muncy 571970
+* Andres Munoz 662253
+* Yairo Munoz 622168
+* Daniel Murphy 502517
+* John Murphy 571974
+* Thomas Murphy 608596
+* Harrison Musgrave 643466
+* Joseph Musgrove 605397
+* William Myers 571976
+* Tyler Naquin 571980
+* Omar Narvaez 553882
+* Joshua-Douglas Naylor 647304
+* Kristopher Negron 502117
+* James Nelson 519076
+* Hector Neris 593576
+* Patrick Neshek 450212
+* Sheldon Neuse 641914
+* Dovydas Neverauskas 596720
+* Christopher Newberry 623470
+* Sean Newcomb 656794
+* Kevin Newman 621028
+* Juan Nicasio 504379
+* Tomas Nido 621512
+* Brandon Nimmo 607043
+* Hector Noesi 456051
+* Stephen Nogosek 668665
+* Aaron Nola 605400
+* Austin Nola 543592
+* Jake Noll 669738
+* Daniel Norris 596057
+* James Norwood 656803
+* Jacob Nottingham 641924
+* Ivan Nova 467100
+* Dominic Nunez 624513
+* Eduardo Nunez 456488
+* Renato Nunez 600524
+* Peter OBrien 598284
+* Brian OGrady 657434
+* Ryan OHearn 656811
+* Tyler ONeill 641933
+* Ryan ORourke 594951
+* Scott Oberg 623184
+* Rougned Odor 596059
+* Jacob Odorizzi 543606
+* Seunghwan Oh 493200
+* Shohei Ohtani 660271
+* Matthew Olson 621566
+* Tyler Olson 621397
+* Rafael Ortega 542364
+* Luis Ortiz 656814
+* Joshua Osich 592612
+* Jose Osuna 591741
+* Roberto Osuna 532077
+* Corey Oswalt 621261
+* Daniel Otero 519096
+* Adam Ottavino 493603
+* Christopher Owings 572008
+* Marcell Ozuna 542303
+* Christopher Paddack 663978
+* Emilio Pagan 641941
+* Daniel Palka 594953
+* Joseph Palumbo 643478
+* Joseph Panik 605412
+* Thomas Pannone 623381
+* Richard Parker 453284
+* Jarrett Parker 592620
+* Gerardo Parra 467827
+* Arthur Parsons 641149
+* James Paxton 572020
+* Joel Payamps 606303
+* Pedro Payano 622797
+* James Pazos 572021
+* Bradley Peacock 502748
+* Steven Pearce 456665
+* Joc Pederson 592626
+* Dustin Pedroia 456030
+* Felix Pena 570240
+* Hunter Pence 452254
+* Senger Peralta 444482
+* Freddy Peralta 642547
+* Wandy Peralta 593974
+* Wily Peralta 503449
+* Jose Peraza 606299
+* Luis Perdomo 606131
+* Cionel Perez 672335
+* Hernan Perez 541650
+* Martin Perez 527048
+* Michael Perez 605421
+* Oliver Perez 424144
+* Roberto Perez 547379
+* Dillon Peters 596071
+* Dustin Peterson 640460
+* Jace Peterson 607054
+* Timothy Peterson 623402
+* Yusmeiro Petit 433589
+* Jacob Petricka 502593
+* Thomas Pham 502054
+* Joshua Phegley 572033
+* David Phelps 475479
+* Brett Phillips 621433
+* Evan Phillips 623465
+* Kevin Pillar 607680
+* Manuel Pina 444489
+* Chadwick Pinder 640461
+* Michael Pineda 501381
+* Ricardo Pinto 620982
+* Jose Pirela 517369
+* Stephen Piscotty 572039
+* Nicholas Pivetta 601713
+* Kevin Plawecki 608700
+* Zach Plesac 668676
+* Adam Plutko 592644
+* Colin Poche 621363
+* Gregory Polanco 570256
+* Jorge Polanco 593871
+* Allen Pollock 572041
+* Thomas Pomeranz 519141
+* Daniel Ponce de Leon 594965
+* Sean Poppen 664092
+* Frederick Porcello 519144
+* Gerald Posey 457763
+* Brooks Pounders 572044
+* Robert Poyner 596074
+* Martin Prado 445988
+* Thomas Pressly 519151
+* David Price 456034
+* Jurickson Profar 595777
+* Austin Pruitt 643493
+* Cesar Puello 527049
+* Yasiel Puig 624577
+* Jose Pujols 405395
+* Andrew Puk 640462
+* Cal Quantrill 615698
+* Jose Quijada 650671
+* Roman Quinn 596451
+* Jose Quintana 500779
+* Tanner Rainey 663432
+* Erasmo Ramirez 541640
+* Hanley Ramirez 434670
+* Harold Ramirez 623912
+* Juan Ramirez 500724
+* Jose Ramirez 608070
+* Neil Ramirez 519166
+* Nicholas Ramirez 598286
+* Noe Ramirez 598287
+* Yefry Ramirez 606162
+* Edubray Ramos 591693
+* Wilson Ramos 467092
+* Matthew Ramsey 543677
+* Rangel Ravelo 592660
+* Robert Ray 592662
+* Raudy Read 600466
+* Jacob Realmuto 592663
+* William Reddick 502210
+* Andrew Reed 607223
+* Cody Reed 642003
+* Michael Reed 605439
+* Sean Reid-Foley 656887
+* Zachary Reininger 643617
+* Anthony Rendon 543685
+* Dustin Renfroe 592669
+* Luis Rengifo 650859
+* Alexander Reyes 621052
+* Franmil Reyes 614177
+* Gerardo Reyes 622103
+* Pablo Reyes 622569
+* Victor Reyes 622682
+* Bryan Reynolds 668804
+* Mark Reynolds 448602
+* Jacob Rhame 642008
+* Clayton Richard 453385
+* Trevor Richards 670950
+* Joseph Rickard 572073
+* Joshua Riddle 595375
+* Michael Riley 663586
+* Edwin Rios 621458
+* Yacksel Rios 605441
+* Rene Rivera 425784
+* Yadiel Rivera 592680
+* Anthony Rizzo 519203
+* Tanner Roark 543699
+* Daniel Robertson 621002
+* David Robertson 502085
+* Drew Robinson 592685
+* Hansel Robles 570663
+* Victor Robles 645302
+* Brady Rodgers 572086
+* Brendan Rodgers 663898
+* Fernando Rodney 407845
+* Carlos Rodon 607074
+* Ivan Rodriguez 605446
+* Eduardo Rodriguez 593958
+* Jefry Rodriguez 622446
+* Jose Rodriguez 642578
+* Richard Rodriguez 593144
+* Ronny Rodriguez 500135
+* Sean Rodriguez 446481
+* Chaz Roe 475054
+* Jacob Rogers 668670
+* Joshua Rogers 642028
+* Taylor Rogers 573124
+* Tyler Rogers 643511
+* Joshua Rojas 668942
+* Miguel Rojas 500743
+* Jordan Romano 605447
+* Salvatore Romano 607219
+* Fernando Romero 622864
+* Austin Romine 519222
+* Sergio Romo 489265
+* Hector Rondon 444468
+* Jose Rondon 602922
+* Adonis Rosa 650738
+* German Rosario 642708
+* Eddie Rosario 592696
+* Randy Rosario 600968
+* Trevor Rosenthal 572096
+* Joseph Ross 605452
+* Tyson Ross 475115
+* Zachary Rosscup 573127
+* Jose Ruiz 614179
+* Rio Ruiz 547004
+* Nicholas Rumbelow 592705
+* Christopher Rusin 543734
+* Addison Russell 608365
+* Kyle Ryan 594986
+* Hyun-Jin Ryu 547943
+* Carsten Sabathia 282332
+* Casey Sadler 594987
+* Connor Sadzeck 592712
+* Tyler Saladino 573135
+* Noel Salas 477569
+* Daniel Salazar 517593
+* Christopher Sale 519242
+* Jeffrey Samardzija 502188
+* Adrian Sampson 592716
+* Aaron Sanchez 592717
+* Adrian Sanchez 506703
+* Anibal Sanchez 434671
+* Gary Sanchez 596142
+* Yolmer Sanchez 570560
+* Pablo Sandoval 467055
+* Patrick Sandoval 663776
+* Miguel Sano 593934
+* Carlos Santana 467793
+* Daniel Santana 542454
+* Dennis Santana 642701
+* Domingo Santana 570267
+* Ervin Santana 429722
+* Anthony Santander 623993
+* Hector Santiago 502327
+* Joshua Sborz 622250
+* Scott Schebler 594988
+* Maxwell Scherzer 453286
+* Brian Schlitter 489295
+* Jonathan Schoop 570731
+* John Schreiber 670167
+* Jaime Schultz 621289
+* Kyle Schwarber 656941
+* Frank Schwindel 643524
+* Robert Scott 582494
+* Tanner Scott 656945
+* Tayler Scott 605463
+* Corey Seager 608369
+* Kyle Seager 572122
+* Jean Segura 516416
+* Samuel Selman 572125
+* Marcus Semien 543760
+* Antonio Senzatela 622608
+* Nicholas Senzel 669222
+* Pedro Severino 600474
+* Paul Sewald 623149
+* Justin Shafer 596101
+* Bryan Shaw 543766
+* Christopher Shaw 622046
+* Travis Shaw 543768
+* Michael Shawaryn 642067
+* Justus Sheffield 656954
+* James Shepherd 605469
+* Jimmie Sherfy 642073
+* Matthew Shoemaker 533167
+* Chasen Shreve 592741
+* Jack Shuck 543776
+* Magneuris Sierra 642423
+* Andrelton Simmons 592743
+* Lucas Sims 608371
+* Tony Sipp 448609
+* Chance Sisco 642082
+* Tyler Skaggs 572140
+* Eric Skoglund 607215
+* Matthew Skole 605474
+* Austin Slater 596103
+* Aaron Slegers 642083
+* Devin Smeltzer 656970
+* John Smith Jr 596105
+* Burch Smith 572143
+* Caleb Smith 592761
+* Dominic Smith 642086
+* Joseph Smith 501925
+* Joshua Smith 605479
+* Kevan Smith 607345
+* Mallex Smith 605480
+* William Smith 669257
+* Justin Smoak 475253
+* Todd Smyly 592767
+* Cy Sneed 605482
+* Blake Snell 605483
+* Chad Sobotka 656977
+* Eric Sogard 519299
+* Nicholas Solak 669256
+* Donovan Solano 456781
+* Yangervis Solarte 500208
+* Jorge Soler 624585
+* Joakim Soria 465657
+* Michael Soroka 647336
+* Edmundo Sosa 624641
+* Gregory Soto 642397
+* Juan Soto 665742
+* Cory Spangenberg 605486
+* Glenn Sparkman 642098
+* George Springer 543807
+* Jeffrey Springs 605488
+* Kenton St. John 657766
+* Jacob Stallings 607732
+* Eric Stamets 608715
+* Craig Stammen 489334
+* Ryne Stanek 592773
+* Giancarlo Stanton 519317
+* Derek Starling 605490
+* Cody Stashak 664054
+* Max Stassi 545358
+* Joshua Staumont 622251
+* Andrew Steckenrider 608716
+* Robert Stephenson 596112
+* Andrew Stevenson 664057
+* Brock Stewart 592779
+* Christin Stewart 621514
+* Demetrius Stewart 621466
+* Kohl Stewart 640464
+* Robert Stock 476594
+* Trevor Story 596115
+* Matthew Strahm 621381
+* Daniel Straily 573185
+* Stephen Strasburg 544931
+* Christopher Stratton 608717
+* Myles Straw 664702
+* Hunter Strickland 519326
+* Thomas Stripling 548389
+* Marcus Stroman 573186
+* Pedro Strop 467008
+* Garrett Stubbs 596117
+* Daniel Stumpf 621385
+* Andrew Suarez 605498
+* Eugenio Suarez 553993
+* Jose Suarez 660761
+* Ranger Suarez 624133
+* Jesus Sucre 491696
+* Wander Suero 593833
+* Brent Suter 608718
+* Ichiro Suzuki 400085
+* Kurt Suzuki 435559
+* James Swanson 621020
+* Erik Swanson 657024
+* Anthony Swarzak 461872
+* Blake Swihart 596119
+* Noah Syndergaard 592789
+* Jameson Taillon 592791
+* Masahiro Tanaka 547888
+* Raimel Tapia 606132
+* Stephen Tarpley 605501
+* Dillon Tate 622253
+* Fernando Tatis 665487
+* Michael Tauchman 643565
+* Beau Taylor 607333
+* Christopher Taylor 621035
+* Josh Taylor 657031
+* Michael Taylor 572191
+* Julio Teheran 527054
+* Ruben Tejada 514913
+* Ryan Tellez 642133
+* Dennis Tepera 572193
+* Matthew Thaiss 642136
+* Eric Thames 519346
+* Lane Thomas 657041
+* Tyler Thornburg 592804
+* Trent Thornton 663423
+* Lewis Thorpe 626929
+* Charles Tilson 605508
+* Jesus Tinoco 622786
+* Yasmany Tomas 630111
+* Joshua Tomlin 458708
+* Abraham Toro 647351
+* Carlos Torres 448614
+* Gleyber Torres 650402
+* Dany Toussaint 657053
+* Wilfredo Tovar 541600
+* Samuel Travis 607752
+* Blake Treinen 595014
+* Jose Trevino 624431
+* Lou Trivino 642152
+* Nicholas Tropeano 607374
+* Michael Trout 545361
+* Mark Trumbo 444432
+* Cole Tucker 657061
+* Kyle Tucker 663656
+* Samuel Tuivailala 592815
+* Troy Tulowitzki 453064
+* Spencer Turnbull 605513
+* Justin Turner 457759
+* Trea Turner 607208
+* Duane Underwood 621249
+* Justin Upton 457708
+* Jose Urena 570632
+* Richard Urena 620446
+* Julio Urias 628711
+* Luis Urias 649966
+* Jose Urquidy 664353
+* Giovanny Urshela 570482
+* Patrick Valaika 642162
+* Framber Valdez 664285
+* Phillips Valdez 570488
+* Breyvic Valera 591971
+* Josh VanMeter 642165
+* Ildemaro Vargas 545121
+* Jason Vargas 450306
+* Andrew Vasquez 607755
+* Christian Vazquez 543877
+* Felipe Vazquez 553878
+* Vincent Velasquez 592826
+* Andrew Velazquez 623205
+* Hector Velazquez 584171
+* Patrick Venditte 519381
+* Jonathan Venters 458924
+* Alex Verdugo 657077
+* Drew VerHagen 572403
+* Justin Verlander 434378
+* Thyago Vieira 600986
+* Jonathan Villar 542340
+* Meibrys Viloria 650619
+* Nicholas Vincent 543883
+* Arodys Vizcaino 527055
+* Daniel Vogelbach 596129
+* Stephen Vogt 519390
+* Louis Voit 572228
+* Edinson Volquez 450172
+* Austin Voth 608723
+* Joseph Votto 458015
+* Michael Wacha 608379
+* LaMonte Wade 664774
+* Tyler Wade 642180
+* Jacob Waguespack 621097
+* Adam Wainwright 425794
+* Marcus Walden 519393
+* Mitchell Walding 605520
+* Christian Walker 572233
+* Jeremy Walker 668683
+* Neil Walker 435522
+* Chad Wallach 595453
+* Jared Walsh 665120
+* Wei-Chung Wang 623913
+* Joseph Ward 621493
+* Adam Warren 476589
+* Anthony Watson 453265
+* Luke Weaver 596133
+* Jacob Webb 657097
+* Logan Webb 657277
+* Jon Webb 643778
+* James Weber 543901
+* Carl Webster 543903
+* Jeffrey Wendelken 605525
+* Joseph Wendle 621563
+* Zachary Wheeler 554430
+* Brian White 643603
+* Rowan Wick 592858
+* Bradley Wieck 623364
+* Matthew Wieters 446308
+* Aaron Wilkerson 658792
+* Stephen Wilkerson 592859
+* Austen Williams 657117
+* Devin Williams 642207
+* Mason Williams 592863
+* Billy Williams 608384
+* Taylor Williams 592865
+* Trevor Williams 592866
+* Johnathan Williamson 607776
+* William Wilson 543935
+* Robert Wilson 435064
+* Bryse Wilson 669060
+* Justin Wilson 458677
+* Anthony Wingenter 622259
+* Jesse Winker 608385
+* Daniel Winkler 595465
+* Patrick Wisdom 621550
+* Matthew Wisler 605538
+* Nicholas Wittgren 621295
+* Randall Wojciechowski 592879
+* Anthony Wolters 547172
+* Kolten Wong 543939
+* Robert Wood 622072
+* Hunter Wood 621056
+* Brandon Woodruff 605540
+* Brandon Workman 519443
+* Matt Wotherspoon 642226
+* Kyle Wright 657140
+* Dennis Wright Jr. 605541
+* Steven Wright 453214
+* Robert Wynns 642851
+* James Yacabonis 642231
+* Jordan Yamamoto 657141
+* Ryan Yarbrough 642232
+* Eric Yardley 642233
+* Michael Yastrzemski 573262
+* Kirby Yates 489446
+* Christian Yelich 592885
+* Gabriel Ynoa 593679
+* Huascar Ynoa 660623
+* Alexander Young 622065
+* Mark Zagunis 657145
+* Daniel Zamora 623354
+* Bernardo Zavala 664874
+* Timothy Zeuch 643615
+* Kyle Zimmer 622092
+* Ryan Zimmerman 475582
+* Jordan Zimmermann 519455
+* Benjamin Zobrist 450314
+* Michael Zunino 572287
